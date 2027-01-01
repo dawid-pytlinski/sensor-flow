@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file alias="sensorflow_voice.png">../../../assets/sensorflow_voice.png</file>
+    </qresource>
+</RCC>

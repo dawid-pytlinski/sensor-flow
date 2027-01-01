@@ -39,3 +39,20 @@ Thumbs.db
 logs/
 recordings/
 *.csv
+
+/.venv_pasr_gpu/
+
+# SensorFlow local artifacts
+/build-msvc/
+/results/
+/.venv*/
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.ogg
+*.bak
+.env
+.env.*
+
+/SensorFlow.local.json

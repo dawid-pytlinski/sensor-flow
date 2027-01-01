@@ -1,0 +1,7 @@
+{
+    "ssh_host":  "raspberrypi.local",
+    "ssh_user":  "user",
+    "ssh_host_key_alias":  "raspberrypi.local",
+    "remote_project_path":  "/home/user/respeaker-physical-ai",
+    "qt_bin":  "C:/Qt/\u003cversion\u003e/msvc2022_64/bin"
+}
